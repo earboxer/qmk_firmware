@@ -188,6 +188,29 @@ const uint16_t PROGMEM encoder_map[][NUM_ENCODERS][NUM_DIRECTIONS] = {
         ENCODER_CCW_CW(KC_DOWN, KC_UP)
     },
 
+    /* Lower  KC_PGDN / KC_PGUP */
+    [_LOWER] = {
+        ENCODER_CCW_CW(KC_PGDN, KC_PGUP),
+        ENCODER_CCW_CW(KC_PGDN, KC_PGUP),
+        ENCODER_CCW_CW(KC_PGDN, KC_PGUP),
+        ENCODER_CCW_CW(KC_PGDN, KC_PGUP),
+        ENCODER_CCW_CW(KC_PGDN, KC_PGUP),
+        ENCODER_CCW_CW(KC_PGDN, KC_PGUP),
+        ENCODER_CCW_CW(KC_PGDN, KC_PGUP),
+        ENCODER_CCW_CW(KC_PGDN, KC_PGUP)
+    },
+    /* Raise KC_DOWN / KC_UP */
+    [_RAISE] = {
+        ENCODER_CCW_CW(KC_DOWN, KC_UP),
+        ENCODER_CCW_CW(KC_DOWN, KC_UP),
+        ENCODER_CCW_CW(KC_DOWN, KC_UP),
+        ENCODER_CCW_CW(KC_DOWN, KC_UP),
+        ENCODER_CCW_CW(KC_DOWN, KC_UP),
+        ENCODER_CCW_CW(KC_DOWN, KC_UP),
+        ENCODER_CCW_CW(KC_DOWN, KC_UP),
+        ENCODER_CCW_CW(KC_DOWN, KC_UP)
+    },
+
     /* Adjust (Lower + Raise)
      *    v- (index) Clockwise / Counter Clockwise                        v- (index) Clockwise / Counter Clockwise
      * ,---------------------------------------------------------------------------------------.
